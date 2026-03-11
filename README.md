@@ -1,2 +1,2 @@
 # rupesh_07
-assignments
+learning git
